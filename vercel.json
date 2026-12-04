@@ -3,7 +3,7 @@
     {
       "source": "/:path*",
       "destination": "https://logiride-transcab.duckdns.org/:path*",
-      "permanent": true
+      "permanent": false
     }
   ]
 }
